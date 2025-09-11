@@ -6,6 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="/src/style.css" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap"
@@ -17,9 +20,9 @@
     <div
       style="background-image: url('https://www.upenn.edu/sites/default/files/styles/crop_5x3/public/2025-09/penn-dental-cedar-2.JPG?h=f6f701a9&itok=LMdQLwjf');"
       class="w-full h-full bg-cover bg-center"></div>
-    <div class="w-full h-full bg-black/50 absolute top-0 left-0"></div>
+<div class="w-full h-full bg-black/50 absolute top-0 left-0"></div>
   </div>
-  <header id="navbar" class="w-full transition-all duration-300 text-white">
+  <header id="navbar" class="w-full transition-all duration-300 text-white z-20">
     <nav>
       <div class="flex items-center justify-between px-5 pt-4 pb-3">
         <i class="block md:hidden" data-lucide="search"></i>
@@ -247,8 +250,9 @@
         <div class="h-full max-sm:py-10 flex justify-center flex-col items-center gap-2 border border-gray-200/30">
           <h2 class="text-2xl font-semibold text-center">Federal Government Updates</h2>
           <div class="w-10 h-1 bg-gray-300 rounded-full"></div>
-          <p class="w-[80%] text-center text-md">Penn is closely monitoring federal policy changes affecting institutions of higher education and academic health
-          systems.</p>
+          <p class="w-[80%] text-center text-md">Penn is closely monitoring federal policy changes affecting
+            institutions of higher education and academic health
+            systems.</p>
           <button class="p-4 px-8 mt-6 border rounded-full">LEARN MORE</button>
         </div>
       </div>
@@ -256,31 +260,134 @@
         <div class="h-full max-sm:py-10 flex justify-center flex-col items-center gap-2 border border-gray-200/30">
           <h2 class="text-2xl font-semibold text-center">Title IX Compliance in Athletics</h2>
           <div class="w-10 h-1 bg-gray-300 rounded-full"></div>
-          <p class="w-[80%] text-center text-md">Penn's Title IX Resolution with the U.S. Department of Education Office for Civil Rights</p>
+          <p class="w-[80%] text-center text-md">Penn's Title IX Resolution with the U.S. Department of Education Office
+            for Civil Rights</p>
           <button class="p-4 px-8 mt-6 border rounded-full">LEARN MORE</button>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="md:min-h-screen mt-10 md:mt-20 px-4 md:px-10 mb-20  text-secondary flex flex-col gap-4 justify-end">
-    <div class="flex  flex-col items-center justify-center gap-10 ">
+  <section class="md:min-h-screen mt-10 md:mt-20  mb-20  text-white flex flex-col gap-4 -z-10">
+    <div class="w-full h-[95vh] absolute" style="background-image: url('public/images/blue-pattern-bg.avif');"
+      class="w-full h-full bg-cover bg-center"></div>
+    <div class="flex z-10 flex-col pt-10 items-center justify-center gap-10 ">
       <div class="flex flex-col items-center gap-2">
         <h1 class="text-3xl font-semibold">Penn Priorities</h1>
         <div class="w-16 h-1 bg-gray-300 rounded-full"></div>
       </div>
-      <p class="w-[50%] text-center">A look at a few of our big picture priorities that improve Penn as we create knowledge to benefit the world.</p>
+      <p class="w-[50%] text-center">A look at a few of our big picture priorities that improve Penn as we create
+        knowledge to benefit the world.</p>
     </div>
-    <div>
-        <div  class="w-[70%] h-[80vh] bg-no-repeat bg-cover flex items-end"
-          style="background-image: url(/public/images/alzheimers-pollution-teaser_0.jpg);">
-          <div class="bg-white w-fit h-18 flex items-center">
-            <span class="px-6">Penn Forward</span>
-            <button class="bg-primary text-white w-18 h-18 flex justify-center items-center" ><i data-lucide="chevron-right"></i></button>
+    <div class="relative mt-10 md:mt-20">
+      <div class="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory px-4 md:px-10 scrollbar-hide">
+        <div class="min-w-[80vw] md:min-w-[40vw] h-[70vh] bg-no-repeat bg-cover snap-center flex items-end shadow-lg"
+          style="background-image: url(/images/alzheimers-pollution-teaser_0.jpg);">
+          <div class="bg-white w-fit flex items-center rounded-tr-xl">
+            <span class="px-6 text-secondary">Penn Forward</span>
+            <button class="bg-primary text-white w-18 h-18 flex justify-center items-center"><i
+                data-lucide="chevron-right"></i></button>
           </div>
         </div>
+        <div class="min-w-[80vw] md:min-w-[40vw] h-[70vh] bg-no-repeat bg-cover snap-center flex items-end shadow-lg"
+          style="background-image: url(/images/alzheimers-pollution-teaser_0.jpg);">
+          <div class="bg-white w-fit flex items-center rounded-tr-xl">
+            <span class="px-6 text-secondary">Penn Forward</span>
+            <button class="bg-primary text-white w-18 h-18 flex justify-center items-center"><i
+                data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+        <div class="min-w-[80vw] md:min-w-[40vw] h-[70vh] bg-no-repeat bg-cover snap-center flex items-end shadow-lg"
+          style="background-image: url(/images/alzheimers-pollution-teaser_0.jpg);">
+          <div class="bg-white w-fit flex items-center rounded-tr-xl">
+            <span class="px-6 text-secondary">Penn Forward</span>
+            <button class="bg-primary text-white w-18 h-18 flex justify-center items-center"><i
+                data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+
+      </div>
+
+      <button
+        class="absolute top-1/2 left-2 -translate-y-1/2  text-gray-300 border border-gray-300 w-12 h-12 flex justify-center items-center rounded-full shadow-lg">
+        <i data-lucide="chevron-left"></i>
+
+      </button>
+
+      <button
+        class="absolute top-1/2 right-2 -translate-y-1/2  text-gray-300 border border-gray-300 w-12 h-12 flex justify-center items-center rounded-full shadow-lg">
+        <i data-lucide="chevron-right"></i>
+      </button>
+    </div>
+    <div class="w-full flex justify-center items-center gap-4 mt-10">
+      <div class="h-4 w-4 bg-primary/70 rounded-full"></div>
+      <div class="h-3 w-3 bg-primary rounded-full"></div>
+      <div class="h-3 w-3 bg-primary rounded-full"></div>
+      <div class="h-3 w-3 bg-primary rounded-full"></div>
+      <div class="h-3 w-3 bg-primary rounded-full"></div>
     </div>
   </section>
+
+  <section class="pb-10">
+    <h1 class="text-center text-secondary text-3xl font-semibold pb-10">Stay Connected</h1>
+    <div class="flex justify-between gap-6  px-4 md:px-10 ">
+      <div style="background-image: url('public/images/blue-pattern-bg.avif');" class="w-96 h-96 bg-cover bg-no-repeat group">
+        <div class="group-hover:bg-primary/30 group-hover:flex hidden h-full w-full flex-col justify-center gap-4 p-6 text-white text-sm">
+          <p>Sheerr Pool at the Pottruck Center reopened this
+          summer after a yearlong renovation. The new
+          features and improvements have made the pool
+          safer and more accessible. Swim lessons and other
+          programming have now returned with the fall
+          semester.</p>
+          <div class="flex items-center gap-1">
+            <div class="h-8 w-8 bg-white/30 flex justify-center items-center rounded-full">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <span>@UOFPENN</span>
+          </div>
+        </div>
+
+      </div>
+      <div style="background-image: url('public/images/blue-pattern-bg.avif');" class="w-96 h-96 bg-cover bg-no-repeat ">
+        <div class="group-hover:bg-primary/30 flex h-full w-full flex-col justify-center gap-4 p-6 text-white text-sm">
+          <p>Sheerr Pool at the Pottruck Center reopened this
+          summer after a yearlong renovation. The new
+          features and improvements have made the pool
+          safer and more accessible. Swim lessons and other
+          programming have now returned with the fall
+          semester.</p>
+          <div class="flex items-center gap-1">
+            <div class="h-8 w-8 bg-white/30 flex justify-center items-center rounded-full">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <span>@UOFPENN</span>
+          </div>
+        </div>
+
+      </div>
+      <div style="background-image: url('public/images/blue-pattern-bg.avif');" class="w-96 h-96 bg-cover bg-no-repeat group">
+        <div class="group-hover:bg-primary/30 group-hover:flex hidden h-full w-full flex-col justify-center gap-4 p-6 text-white text-sm">
+          <p>Sheerr Pool at the Pottruck Center reopened this
+          summer after a yearlong renovation. The new
+          features and improvements have made the pool
+          safer and more accessible. Swim lessons and other
+          programming have now returned with the fall
+          semester.</p>
+          <div class="flex items-center gap-1">
+            <div class="h-8 w-8 bg-white/30 flex justify-center items-center rounded-full">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <span>@UOFPENN</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    
+  </footer>
 
 </body>
 
