@@ -12,21 +12,75 @@
     rel="stylesheet">
 </head>
 
-<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen p-4">
-
-  <h1 class="text-4xl font-bold text-gray-800 mb-4">Welcome to the Gym Gate</h1>
-  <p class="text-gray-700 text-lg text-center max-w-md">
-    This is our cloning gate for the gym.
-  </p>
-
-  <div id="app" class="mt-6 w-full text-center font-bold max-w-md bg-white rounded-lg shadow-md p-6">
-    Welcome 👋👋
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen bg-no-repeat bg-contain">
+  <div class="w-full h-[95vh] absolute top-0 left-0 -z-10">
+    <div
+      style="background-image: url('https://www.upenn.edu/sites/default/files/styles/crop_5x3/public/2025-09/penn-dental-cedar-2.JPG?h=f6f701a9&itok=LMdQLwjf');"
+      class="w-full h-full bg-cover bg-center"></div>
+    <div class="w-full h-full bg-black/50 absolute top-0 left-0"></div>
   </div>
+  <header id="navbar" class="w-full transition-all duration-300 text-white">
+    <nav>
+      <div class="flex items-center justify-between px-5 pt-4 pb-3">
+        <div>
+          <img id="logo" class="h-16" src="/images/UPenn-logo.svg" alt="UPenn logo (white)">
+        </div>
+        <div class="flex items-center gap-16">
+          <i data-lucide="search"></i>
+          <div class="flex items-center gap-4">
+            <button class="flex gap-2 items-center"><span>Resource </span><i data-lucide="chevron-down"></i></button>
+            <button class="flex items-center bg-primary text-white btn text-xs">GIVE TO PENN</button>
+          </div>
+        </div>
+      </div>
 
-  <p class="mt-6 text-gray-500 italic text-center">
-    "Gym Gate"
-  </p>
+      <div class="border-b "></div>
+
+      <ul class="flex justify-self-end gap-4 px-5 py-2 text-sm font-bold">
+        <li class="flex items-center gap-2"><span>ACADEMIC</span><i data-lucide="chevron-down"></i></li>
+        <li class="text-md separator text-gray-400">/</li>
+        <li class="flex items-center gap-2"><span>ADMISSION & AID</span><i data-lucide="chevron-down"></i></li>
+        <li class="text-md separator text-gray-400">/</li>
+        <li class="flex items-center gap-2"><span>ATHLETICS</span><i data-lucide="chevron-down"></i></li>
+        <li class="text-md separator text-gray-400">/</li>
+        <li class="flex items-center gap-2"><span>RESEARCH & INNOVATION</span><i data-lucide="chevron-down"></i></li>
+        <li class="text-md separator text-gray-400">/</li>
+        <li class="flex items-center gap-2"><span>LIFE AT PENN</span><i data-lucide="chevron-down"></i></li>
+        <li class="text-md separator text-gray-400">/</li>
+        <li class="flex items-center gap-2"><span>ABOUT</span><i data-lucide="chevron-down"></i></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="h-screen bg-gray-100"></main>
+  <section class="h-screen bg-gray-200"></section>
+  <section class="h-screen bg-gray-300"></section>
 </body>
+
+<script>
+  const navbar = document.getElementById("navbar");
+  const logo = document.getElementById("logo");
+
+  let height = window.innerHeight;
+  window.addEventListener('resize', () => { height = window.innerHeight; });
+
+  const logoWhite = "/images/UPenn-logo.svg";
+  const logoDark = "/images/UPenn-logo-dark.svg";
+
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > height) {
+      navbar.classList.remove("text-white");
+      navbar.classList.add("fixed", "top-0", "left-0", "right-0", "shadow-md", "bg-white", "text-secondary");
+      logo.src = logoDark;
+    } else {
+      navbar.classList.remove("fixed", "top-0", "left-0", "right-0", "shadow-md", "bg-white", "text-secondary");
+      navbar.classList.add("text-white");
+      logo.src = logoWhite;
+    }
+  });
+</script>
+
 <script src="https://unpkg.com/lucide@latest"></script>
 <script>
   lucide.createIcons();
