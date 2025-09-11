@@ -12,7 +12,7 @@
     rel="stylesheet">
 </head>
 
-<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen bg-no-repeat bg-contain">
+<body class="items-center font-rubik">
   <div class="w-full h-[95vh] absolute top-0 left-0 -z-10">
     <div
       style="background-image: url('https://www.upenn.edu/sites/default/files/styles/crop_5x3/public/2025-09/penn-dental-cedar-2.JPG?h=f6f701a9&itok=LMdQLwjf');"
@@ -22,21 +22,23 @@
   <header id="navbar" class="w-full transition-all duration-300 text-white">
     <nav>
       <div class="flex items-center justify-between px-5 pt-4 pb-3">
+        <i data-lucide="search"></i>
         <div>
-          <img id="logo" class="h-16" src="/images/UPenn-logo.svg" alt="UPenn logo (white)">
+          <img id="logo" class="h-10 md:h-16" src="/images/UPenn-logo.svg" alt="UPenn logo (white)">
         </div>
-        <div class="flex items-center gap-16">
+        <div class="hidden md:flex items-center gap-16">
           <i data-lucide="search"></i>
           <div class="flex items-center gap-4">
             <button class="flex gap-2 items-center"><span>Resource </span><i data-lucide="chevron-down"></i></button>
             <button class="flex items-center bg-primary text-white btn text-xs">GIVE TO PENN</button>
           </div>
         </div>
+        <i class="text-7xl w-10 h-10 md:hidden" data-lucide="menu"></i>
       </div>
 
       <div class="border-b "></div>
 
-      <ul class="flex justify-self-end gap-4 px-5 py-2 text-sm font-bold">
+      <ul class="hidden md:flex justify-self-end gap-4 px-5 py-2 text-sm font-bold">
         <li class="flex items-center gap-2"><span>ACADEMIC</span><i data-lucide="chevron-down"></i></li>
         <li class="text-md separator text-gray-400">/</li>
         <li class="flex items-center gap-2"><span>ADMISSION & AID</span><i data-lucide="chevron-down"></i></li>
@@ -51,10 +53,108 @@
       </ul>
     </nav>
   </header>
+  <main class="min-h-[70vh] flex justify-center md:max-w-[60%] flex-col text-white px-4 md:px-10 group">
+    <div
+      class="relative bottom-0 transition-all duration-500 ease-in-out  md:group-hover:bottom-14 group-hover:bottom-20">
+      <h3 class="text-sm font-bold uppercase">Health & Medicine</h3>
+      <h2 class="text-4xl">
+        Penn Dental on Cedar bridges medicine and dentistry, lightens ER demands
+      </h2>
 
-  <main class="h-screen bg-gray-100"></main>
-  <section class="h-screen bg-gray-200"></section>
-  <section class="h-screen bg-gray-300"></section>
+      <span class="hidden group-hover:block absolute w-full p-4 rounded transition-transform duration-500 ease-in-out">
+        Penn Dental Medicine at PHMC on Cedar is one of five community care programs the School of Dental Medicine
+        operates. At Penn Dental on Cedar, part of the mission is to integrate dental and medical care.
+      </span>
+    </div>
+  </main>
+
+
+  <section class="bg-white mt-20 px-4 sm:px-10 text-secondary flex flex-col gap-4">
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
+      <div>
+        <span class="text-3xl sm:text-5xl font-bold">News</span>
+        <div class="w-10 h-1 bg-secondary/40 mt-1"></div>
+      </div>
+      <div class="w-full sm:w-40 h-fit flex justify-between border-b border-gray-300">
+        <span class="pb-2">Topic</span>
+        <i data-lucide="chevron-down"></i>
+      </div>
+    </div>
+
+    <div class="flex flex-col lg:flex-row gap-6 border-x border-gray-300 pl-4">
+      <div class="flex-1 flex flex-col gap-4 text-center lg:text-left border-r border-gray-300 pr-4">
+        <img class="w-full h-auto" src="public/images/alzheimers-pollution-teaser_0.jpg" alt="">
+        <div class="text-center">
+          <h1 class="uppercase text-primary text-sm font-medium">Health & Medicine</h1>
+          <h2 class="text-2xl sm:text-3xl font-semibold hover:underline">Exposure to air pollution worsens Alzheimer’s
+            disease</h2>
+        </div>
+      </div>
+      <div class="flex-1 flex flex-col lg:flex-row gap-4">
+        <div class="flex-1 flex flex-col gap-4 text-center">
+          <div class="flex flex-col gap-2 text-center border-b border-r pr-4 border-gray-300 pb-4">
+            <img class="w-full h-auto" src="public/images/alzheimers-pollution-teaser_0.jpg" alt="">
+            <h1 class="uppercase text-primary text-sm font-medium">Health & Medicine</h1>
+            <h2 class="text-sm hover:underline">Exposure to air pollution worsens Alzheimer’s disease</h2>
+            <div class="flex justify-center mt-2">
+              <div class="h-1 w-10 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2 text-center border-b border-r pr-4 border-gray-300 py-4">
+            <img class="w-full h-auto" src="public/images/alzheimers-pollution-teaser_0.jpg" alt="">
+            <h1 class="uppercase text-primary text-sm font-medium">Health & Medicine</h1>
+            <h2 class="text-sm hover:underline">Exposure to air pollution worsens Alzheimer’s disease</h2>
+            <div class="flex justify-center mt-2">
+              <div class="h-1 w-10 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-1 flex flex-col gap-4">
+          <div class="flex flex-col gap-2 text-center border-b  pr-4 border-gray-300 pb-4">
+            <img class="w-full h-auto" src="public/images/alzheimers-pollution-teaser_0.jpg" alt="">
+            <h1 class="uppercase text-primary text-sm font-medium">Health & Medicine</h1>
+            <h2 class="text-sm hover:underline">Exposure to air pollution worsens Alzheimer’s disease</h2>
+            <div class="flex justify-center mt-2">
+              <div class="h-1 w-10 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-2 text-center border-b border-gray-300 py-4 pr-4">
+            <img class="w-full h-auto" src="public/images/alzheimers-pollution-teaser_0.jpg" alt="">
+            <h1 class="uppercase text-primary text-sm font-medium">Health & Medicine</h1>
+            <h2 class="text-sm hover:underline">Exposure to air pollution worsens Alzheimer’s disease</h2>
+            <div class="flex justify-center mt-2">
+              <div class="h-1 w-10 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section style="background-image: url(/public/images/padl-lab-technician_1.avif);"
+    class="h-screen bg-no-repeat bg-cover mt-20 flex items-center px-10">
+    <div class="h-[70%] md:w-xl text-white font-light p-2 bg-[#011f5b]">
+      <div class="h-full flex justify-center flex-col items-center gap-2 border border-gray-200/30">
+        <h1>Health & Medicine</h1>
+        <h2 class="text-2xl font-semibold text-center">Keeping food safe and animals healthy</h2>
+        <div class="w-10 h-1 bg-gray-300 rounded-full"></div>
+        <p class="w-[80%] text-center text-sm">As part of the Pennsylvania Animal Diagnostic Laboratory System (PADLS),
+          Penn Vet’s New Bolton Center helps to protect
+          animals and humans from health threats and minimize agricultural economic loss.</p>
+        <button class="p-4 px-8 mt-6 border rounded-full">LEARN MORE</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="h-screen mt-20 px-10 text-secondary">
+    <div>
+      <span class="text-3xl sm:text-5xl font-bold">Upcoming Events</span>
+      <div class="w-20 h-1 bg-secondary/40 mt-1 rounded-full"></div>
+    </div>
+    <div>
+      
+    </div>
+  </section>
 </body>
 
 <script>
