@@ -22,7 +22,7 @@
   <header id="navbar" class="w-full transition-all duration-300 text-white">
     <nav>
       <div class="flex items-center justify-between px-5 pt-4 pb-3">
-        <i data-lucide="search"></i>
+        <i class="block md:hidden" data-lucide="search"></i>
         <div>
           <img id="logo" class="h-10 md:h-16" src="/images/UPenn-logo.svg" alt="UPenn logo (white)">
         </div>
@@ -146,15 +146,142 @@
     </div>
   </section>
 
-  <section class="h-screen mt-20 px-10 text-secondary">
+  <section class="min-h-screen mt-20 px-4 md:px-10 text-secondary flex flex-col gap-4">
     <div>
-      <span class="text-3xl sm:text-5xl font-bold">Upcoming Events</span>
+      <span class="text-3xl sm:text-5xl">Upcoming Events</span>
       <div class="w-20 h-1 bg-secondary/40 mt-1 rounded-full"></div>
     </div>
-    <div>
-      
+
+    <div class="flex flex-col md:flex-row gap-6">
+      <div class="md:md:w-[33%]">
+        <div style="background-image: url(public/images/alzheimers-pollution-teaser_0.jpg);"
+          class="h-[60vh] bg-cover bg-no-repeat flex flex-col justify-between">
+          <div class="w-16 h-22 flex flex-col items-center justify-between self-end">
+            <div class="h-[35%] w-full bg-primary text-white flex justify-center items-center">SEP</div>
+            <div class="h-[65%] w-full bg-white text-3xl text-secondary flex justify-center items-center">11</div>
+          </div>
+          <div class="w-72">
+            <div class="bg-white py-2">
+              <div class="w-full text-secondary">Special Events
+              </div>
+              <div class="h-1 w-20 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 class="font-semibold">Cores Day 2025</h2>
+          <p class="text-sm">The annual Cores Day event is a joint venture between Penn Vet, the Children’s Hospital of
+            Philadelphia,
+            the Perelman
+            School of Medicine, and the Wistar Institute to showcase the many biomedical research services and resources
+            available
+            at Penn. This program is an opportunity for students, faculty, and staff to learn about research core
+            facilities across
+            the University and speak with core facility personnel. Register to attend.</p>
+        </div>
+      </div>
+      <div class="w-0.5 min-h-full bg-gray-300"></div>
+      <div class="md:w-[33%]">
+        <div style="background-image: url(public/images/alzheimers-pollution-teaser_0.jpg);"
+          class="h-[60vh] bg-cover bg-no-repeat flex flex-col justify-between">
+          <div class="w-16 h-22 flex flex-col items-center justify-between self-end">
+            <div class="h-[35%] w-full bg-primary text-white flex justify-center items-center">SEP</div>
+            <div class="h-[65%] w-full bg-white text-3xl text-secondary flex justify-center items-center">11</div>
+          </div>
+          <div class="w-72">
+            <div class="bg-white py-2">
+              <div class="w-full text-secondary">Special Events
+              </div>
+              <div class="h-1 w-20 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 class="font-semibold">Cores Day 2025</h2>
+          <p class="text-sm">The annual Cores Day event is a joint venture between Penn Vet, the Children’s Hospital of
+            Philadelphia,
+            the Perelman
+            School of Medicine, and the Wistar Institute to showcase the many biomedical research services and resources
+            available
+            at Penn. This program is an opportunity for students, faculty, and staff to learn about research core
+            facilities across
+            the University and speak with core facility personnel. Register to attend.</p>
+        </div>
+      </div>
+      <div class="w-0.5 min-h-full bg-gray-300"></div>
+      <div class="md:w-[33%]">
+        <div style="background-image: url(public/images/alzheimers-pollution-teaser_0.jpg);"
+          class="h-[60vh] bg-cover bg-no-repeat flex flex-col justify-between">
+          <div class="w-16 h-22 flex flex-col items-center justify-between self-end">
+            <div class="h-[35%] w-full bg-primary text-white flex justify-center items-center">SEP</div>
+            <div class="h-[65%] w-full bg-white text-3xl text-secondary flex justify-center items-center">11</div>
+          </div>
+          <div class="w-72">
+            <div class="bg-white py-2">
+              <div class="w-full text-secondary">Special Events
+              </div>
+              <div class="h-1 w-20 bg-gray-300 rounded-full"></div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 class="font-semibold">Cores Day 2025</h2>
+          <p class="text-sm">The annual Cores Day event is a joint venture between Penn Vet, the Children’s Hospital of
+            Philadelphia,
+            the Perelman
+            School of Medicine, and the Wistar Institute to showcase the many biomedical research services and resources
+            available
+            at Penn. This program is an opportunity for students, faculty, and staff to learn about research core
+            facilities across
+            the University and speak with core facility personnel. Register to attend.</p>
+        </div>
+      </div>
+
     </div>
   </section>
+
+  <section class="md:min-h-screen mt-10 md:mt-20 px-4 md:px-10 text-secondary flex flex-col gap-4">
+    <span>MORE EVENTS VIA PENN TODAY</span>
+    <div class="flex flex-col md:flex-row gap-6 mt-2 md:mt-20">
+      <div class=" md:h-[70vh] md:w-xl text-white font-light p-2 bg-[#011f5b]">
+        <div class="h-full max-sm:py-10 flex justify-center flex-col items-center gap-2 border border-gray-200/30">
+          <h2 class="text-2xl font-semibold text-center">Federal Government Updates</h2>
+          <div class="w-10 h-1 bg-gray-300 rounded-full"></div>
+          <p class="w-[80%] text-center text-md">Penn is closely monitoring federal policy changes affecting institutions of higher education and academic health
+          systems.</p>
+          <button class="p-4 px-8 mt-6 border rounded-full">LEARN MORE</button>
+        </div>
+      </div>
+      <div class="md:h-[70vh] md:w-xl text-white font-light p-2 bg-[#011f5b]">
+        <div class="h-full max-sm:py-10 flex justify-center flex-col items-center gap-2 border border-gray-200/30">
+          <h2 class="text-2xl font-semibold text-center">Title IX Compliance in Athletics</h2>
+          <div class="w-10 h-1 bg-gray-300 rounded-full"></div>
+          <p class="w-[80%] text-center text-md">Penn's Title IX Resolution with the U.S. Department of Education Office for Civil Rights</p>
+          <button class="p-4 px-8 mt-6 border rounded-full">LEARN MORE</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="md:min-h-screen mt-10 md:mt-20 px-4 md:px-10 mb-20  text-secondary flex flex-col gap-4 justify-end">
+    <div class="flex  flex-col items-center justify-center gap-10 ">
+      <div class="flex flex-col items-center gap-2">
+        <h1 class="text-3xl font-semibold">Penn Priorities</h1>
+        <div class="w-16 h-1 bg-gray-300 rounded-full"></div>
+      </div>
+      <p class="w-[50%] text-center">A look at a few of our big picture priorities that improve Penn as we create knowledge to benefit the world.</p>
+    </div>
+    <div>
+        <div  class="w-[70%] h-[80vh] bg-no-repeat bg-cover flex items-end"
+          style="background-image: url(/public/images/alzheimers-pollution-teaser_0.jpg);">
+          <div class="bg-white w-fit h-18 flex items-center">
+            <span class="px-6">Penn Forward</span>
+            <button class="bg-primary text-white w-18 h-18 flex justify-center items-center" ><i data-lucide="chevron-right"></i></button>
+          </div>
+        </div>
+    </div>
+  </section>
+
 </body>
 
 <script>
